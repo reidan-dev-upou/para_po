@@ -8,6 +8,7 @@ from src.lib.io import append_csv
 from src.lib.io.routes import add_route
 from src.lib.io.routes import remove_route
 from src.lib.io.stops import overwrite_stops
+from src.lib.io.trip_cache import clear_trip_cache
 
 
 
@@ -215,10 +216,9 @@ def add_a_stop():
             }
         add_route(new_segment)
         append_csv(DATA_DIR / "stops.csv", {"stop_name": new_stop})
+        clear_trip_cache()
         print("")
-        print("------------------------")
-        print("stop successfully added!")  
-        print("------------------------") 
+        print("stop successfully added!")   
     except:
         print("Saving failed. Please contact technical support")
         
@@ -352,10 +352,9 @@ def add_a_segment():
             "distance_km": new_distance
             }
         add_route(new_segment)
+        clear_trip_cache()
         print("")
-        print("---------------------------")
-        print("segment successfully added!")  
-        print("---------------------------") 
+        print("segment successfully added!")   
     except:
         print("Saving failed. Please contact technical support")
 
@@ -460,6 +459,7 @@ def remove_a_stop():
                     new_csv_stops.append(item)
 
             overwrite_stops(new_csv_stops)
+        clear_trip_cache()    
         print("")
         print(f"{delete_stop} successfully removed!")
     except:

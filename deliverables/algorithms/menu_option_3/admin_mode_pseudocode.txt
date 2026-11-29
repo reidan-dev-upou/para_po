@@ -390,6 +390,14 @@ DEFINE function remove_a_stop with no parameters
 END FUNCTION
 
 
+(code is in src/lib/io/trip_cache.py as per dan)
+DEFINE clear_trip_cache which takes no parameter
+      SAVE DATA_DIR/"trip_cache.csv" to a variable called file_path
+      OPEN file_path in write mode then save to a variable called cache_trip
+      WRITE the header row into cache_trip
+END FUNCTION
+
+
 START
 DECLARE admin_mode_user_attempt, checker_result
 SET checker_result to FALSE

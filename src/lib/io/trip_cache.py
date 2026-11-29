@@ -45,3 +45,21 @@ def add_trip_cache(start, end, paths):
                 "distance_km": distance_km,
                 "route_name": route_name,
             })
+
+# Author: Jose Paolo Aguiluz
+def clear_trip_cache():
+    """This function clears all the rows of trip_cache.csv and keeps only the header.
+        This occurs whenever admin adds/removes a stop or segment. 
+        This function takes no parameters and returns no value"""
+    file_path = DATA_DIR/"trip_cache.csv"
+    with open(file_path, "w", newline="", encoding="utf-8") as cache_trip:
+        csv.writer(cache_trip).writerow([
+            "stop_a", 
+            "stop_b",
+            "path_index",
+            "hop_index",
+            "from_stop",
+            "to_stop",
+            "distance_km",
+            "route_name",
+            ])
