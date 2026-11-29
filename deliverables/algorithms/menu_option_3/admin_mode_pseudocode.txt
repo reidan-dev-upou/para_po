@@ -19,7 +19,7 @@ DEFINE function admin_mode_choices with no parameters
             ELSE IF choice equal to "3" THEN
                   CALL add_a_segment function
             ELSE IF choice equal to "4" THEN
-                  CALL remove a segment function (function to be decided)
+                  CALL remove_a_segment function
             ELSE IF choice equal to "5" THEN
                   RETURN
             ELSE
@@ -163,6 +163,7 @@ TRY
       SET new_segment to a row with route_name = full_route_name, stop_a = stop number connection_choice in chosen_route, stop_b = new_stop, and distance_km = new_distance
       CALL add_route with new_segment as its argument
       SAVE new_stop to stops.csv using append_csv
+      CALL clear_trip_cache function
       DISPLAY "stop successfully added!"
 EXCEPT
       DISPLAY "Saving failed. Please contact technical support."
@@ -276,8 +277,13 @@ WHILE TRUE
       END IF
 END WHILE
 TRY
-      SET new_segment to a row with route_name = full_route_name, stop_a = stop number stop_1 of chosen_route, stop_b = stop number stop_2 of chosen_route, and distance_km = new_distance
+      SET new_segment to a row with route_name = 
+      full_route_name, 
+      stop_a = stop number stop_1 of chosen_route, 
+      stop_b = stop number stop_2 of chosen_route, and 
+      distance_km = new_distance
       CALL add_route with new_segment as its argument
+      CALL clear_trip_cache function
       DISPLAY "segment successfully added!"
 EXCEPT
       DISPLAY "Saving failed. Please contact technical support."
@@ -383,11 +389,112 @@ DEFINE function remove_a_stop with no parameters
                   END FOR
                   CALL overwrite_stops with new_csv_stops as its argument
             END IF
+            CALL clear_trip_cache function
             DISPLAY in this format "{delete_stop} successfully removed!"
       EXCEPT
             DISPLAY "Removal failed. Please contact technical support."
       END TRY
 END FUNCTION
+
+
+
+DEFINE function remove_a_segment with no parameters
+CALL read_routes function and save to a variable csv_routes
+CALL choose_route and save the result to full_route_name
+IF full_route_name equal to NONE THEN
+     RETURN to admin mode
+END IF
+SPLIT full_route_name by the whitespace at most 1 keeping index[1] and SAVE to the variable endpoints
+SPLIT endpoints by the hyphen and spaces " - " and SAVE to the variable endpoint_parts
+WHILE TRUE
+      SET chosen_route to an empty list
+      FOR each row in csv_routes
+            IF route_name of row equal to full_route_name THEN
+                  IF stop_a of row not in chosen_route THEN
+                        ADD stop_a of row to chosen_route
+                  END IF
+                  IF stop_b of row not in chosen_route THEN
+                        ADD stop_b of row to chosen_route
+                  END IF
+            END IF
+      END FOR
+      DISPLAY chosen_route in this format "[number] stop name"
+      DISPLAY "Enter 0 to exit"
+      DISPLAY "Choose stop A (enter a number): "
+      ASSIGN response to stop_1
+      APPLY strip method to stop_1
+      IF stop_1 equal to "0" THEN
+            RETURN to admin mode menu
+      END IF
+      IF stop_1 not equal to whole number THEN
+            DISPLAY "Invalid choice. Enter a number from 1 to {length of chosen_route} or enter 0 to exit"
+      ELSE IF stop_1 is greater than length of chosen_route or stop_1 is less than 1 THEN
+            DISPLAY "Invalid choice. Enter a number from 1 to {length of chosen_route} or enter 0 to exit"
+      ELSE IF stop A's name found in endpoint_parts THEN
+            DISPLAY in this format "Segments connected to either {endpoint_parts[0]} or {endpoint_parts[1]} can't be removed. Please choose another stop or enter 0 to exit."
+      ELSE
+            break
+      END IF
+END WHILE
+DISPLAY "Stop A: {stop number stop_1 in chosen_route}"
+WHILE TRUE
+      DISPLAY chosen_route in this format "[number] stop name"
+      DISPLAY "Enter 0 to exit"
+      DISPLAY "Choose stop B (enter a number): "
+      ASSIGN response to variable stop_2
+      APPLY strip method to stop_2
+      IF stop_2 equal to "0" THEN
+            RETURN to admin mode menu
+      END IF
+      IF stop_2 not equal to whole number THEN
+            DISPLAY "Invalid choice. Enter a number from 1 to {length of chosen_route} or enter 0 to exit"
+      ELSE IF stop_2 equal to stop_1 THEN
+            DISPLAY "Stop B can't be the same as stop A {stop number stop_1 in chosen_route}. Please choose another stop or enter 0 to exit"
+      ELSE IF stop_2 is greater than length of chosen_route or stop_2 is less than 1 THEN
+            DISPLAY "Invalid choice. Enter a number from 1 to {length of chosen_route} or enter 0 to exit"
+      ELSE IF stop B's name found in endpoint_parts THEN
+            DISPLAY in this format "Segments connected to either {endpoint_parts[0]} or {endpoint_parts[1]} can't be removed. Please choose another stop or enter 0 to exit."
+      ELSE
+            SET variable does_exist to FALSE
+            FOR items in csv_routes
+                  IF route_name of items equal to full_route_name THEN
+                        IF stop_a of items equal to stop number stop_1 in chosen_route and stop_b of items equal to stop number stop_2 of chosen_route or stop_a of items equal to stop number stop_2 of chosen_route and stop_b of items equal to stop number stop_1 of chosen_route THEN
+                              SET does_exist to TRUE
+                        END IF
+                  END IF
+            END FOR
+            IF does_exist equal to FALSE THEN
+                  DISPLAY "A segment between {stop number stop_1 of chosen_route} and {stop number stop_2 of chosen_route} does not exist. Please choose another stop or enter 0 to exit"
+            ELSE
+                  break
+            END IF
+      END IF
+END WHILE
+WHILE TRUE
+      DISPLAY "Remove this segment? (Y/N): "
+      ASSIGN response to variable remove_segment
+      APPLY strip and lower method to remove_segment
+      IF remove_segment equal to "y" THEN
+            break
+      ELSE IF remove_segment equal to "n" THEN
+            RETURN to admin mode menu
+      ELSE
+            DISPLAY "Invalid input. Please enter Y or N only"
+      END IF
+END WHILE
+TRY
+      SET delete_segment into a dictionary with these keys and values
+            "route_name": full_route_name,
+            "stop_a": stop number stop_1 in chosen_route,
+            "stop_b": stop number stop_2 in chosen_route
+      CALL remove_route with delete_segment as its argument
+      CALL clear_trip_cache function
+      DISPLAY in this format "The segment between {stop number stop_1 in chosen_route} and {stop number stop_2 in chosen_route} was successfully removed!"
+EXCEPT
+      DISPLAY "Removal failed. Please contact technical support."
+END TRY
+END FUNCTION
+
 
 
 (code is in src/lib/io/trip_cache.py as per dan)
