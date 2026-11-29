@@ -8,3 +8,4 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-28,Kayleen Rosette Lagunday,0.25,updated computation_of_fare_pseudocode.md to match the python code,none yet,none
 2026-11-28,Kayleen Rosette Lagunday,0.25,added docstrings to get_group_settings() and get_group_seed(),none yet,none
 2026-11-28,Kayleen Rosette Lagunday,0.25,updated get_group_seed() function,none yet,none
+2026-11-30,Kayleen Rosette Lagunday,0.25,added authors to search_recursively() and find_all_paths(),none yet,none
