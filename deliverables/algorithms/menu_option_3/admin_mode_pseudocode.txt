@@ -67,6 +67,7 @@ END FUNCTION
 DEFINE function add_a_stop with no parameters
 CALL read_stops function and save to a variable csv_stops
 CALL read_routes function and save to a variable csv_routes
+SET blocked_characters to a list of !, @, #, $, %, ^, &, *, <, >, +, =, |
 WHILE TRUE
       DISPLAY "Enter 0 to exit"
       DISPLAY "Please enter stop name: "
@@ -81,10 +82,18 @@ WHILE TRUE
                   SET duplicate_checker to TRUE
             END IF
       END FOR
+      SET special_character to FALSE
+      FOR each letter in new_stop
+          IF letter in blocked_characters THEN
+             SET special_character to TRUE
+          END IF
+      END FOR
       IF duplicate_checker equal to TRUE THEN
             DISPLAY "{new_stop with title method} already exists. Please try again or enter 0 to exit"
       ELSE IF new_stop is empty THEN
             DISPLAY "Stop names must contain letters and/or numbers. Please try again or enter 0 to exit"
+      ELSE IF special_character equal to TRUE THEN 
+            DISPLAY "{new_stop with title method} has special characters that are not allowed. Please enter another name or enter 0 to exit."      
       ELSE
             break
       END IF
