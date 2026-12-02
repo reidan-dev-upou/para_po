@@ -9,8 +9,9 @@ def show_menu_4():
     # Pause so this doesn't go straight back to the main menu.
     input("Press any button to continue...")
 
+import math
 
-
+from src.lib.setup import get_group_settings
 from src.lib.io.trip_history import read_trip_history
 from src.lib.utils import find_all_paths, stop_names
 
@@ -104,6 +105,31 @@ def rank_paths_by_fewest_transfers(valid_paths):
         results.append((path, transfers))
 
     return results
+
+# Author: Mary Rose P Ramos
+# Menu Option 4: Cheapest Fare Feature 
+
+def get_cheapest_fare_paths(start, end, passenger_type, limit=3):
+    """Find the three available jeepney routes with the lowest estimated fares."""
+
+    # Get the available jeepney stops.
+    available_stops = stop_names()
+
+    valid_start = None
+    valid_end = None
+
+    # Check whether the entered stops are valid.
+    for stop in available_stops:
+
+        if stop.lower() ==start.strip().lower():
+            valid_start = stop
+
+        if stop.lower() ==end.strip().lower():
+            valid_end = stop
+
+    # Stop if either stop is not found.
+    if valid_start is None or valid_end is None:
+        return []
 
 
 # Author: Mary Rose P Ramos
