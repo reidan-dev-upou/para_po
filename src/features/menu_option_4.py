@@ -16,9 +16,10 @@ from src.lib.utils import find_all_paths, stop_names
 
 # Author: Karol Anne Panaligan
 def get_most_searched_destinations():
-    """This function retrieves trip history and displays the top 5 most searched destinations
-
-    Returns None. Prints most searched destinations with ranks names and counts."""
+    """Retrieves and displays the top 5 most searched destinations.
+    Parameters: None.
+    Returns a list of tuples containing rank, destination name and search count.
+    """
 
     trip_history = read_trip_history()
     if not trip_history:
