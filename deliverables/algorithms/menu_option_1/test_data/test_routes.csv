@@ -1,0 +1,12 @@
+route_name,stop_a,stop_b,distance_km
+R1,A,B,1.0
+R1,B,C,1.0
+R1,C,D,1.0
+R1,D,E,1.0
+R2,B,F,1.0
+R3,C,G,1.0
+R3,G,E,1.0
+R4,A,H,1.0
+R5,F,K,1.0
+R5,K,L,1.0
+R5,L,M,1.0

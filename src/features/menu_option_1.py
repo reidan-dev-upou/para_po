@@ -61,6 +61,28 @@ def get_total_fare(distance, passenger_type):
     fare, _ = get_fare_breakdown(distance, passenger_type)
     return fare
 
+def get_path_fare(path, passenger_type):
+    """Total fare for a path, summed per ride (consecutive hops on the same route)."""
+    total = 0
+    route = None
+    ride_distance = 0
+    for from_stop, to_stop, distance_km, route_name in path:
+        if route_name != route:
+            if route is not None:
+                total += get_total_fare(ride_distance, passenger_type)
+            route = route_name
+            ride_distance = 0
+        ride_distance += distance_km
+    if route is not None:
+        total += get_total_fare(ride_distance, passenger_type)
+    return total
+
+def get_path_distance(path):
+    total = 0
+    for from_stop, to_stop, distance_km, route_name in path:
+        total += distance_km
+    return total
+
 
 
 # Author: Reiniel Dan Pablo
@@ -110,14 +132,21 @@ def find_route(origin, destination, passenger_type, sort_choice):
     print("Searching...")
     paths = find_all_paths(start=origin, end=destination)
 
-    # Fewest transfers: keep only the top 3 paths, in ranked order.
-    if sort_choice == "3":
+    sort_labels = {"1": "cheapest fare", "2": "shortest distance", "3": "fewest transfers"}
+
+    def fare_key(path):
+        return get_path_fare(path, passenger_type)
+
+    if sort_choice == "1":
+        paths.sort(key=fare_key)
+    elif sort_choice == "2":
+        paths.sort(key=get_path_distance)
+    else:
+        # Fewest transfers: keep only the top 3 paths, in ranked order.
         ranked = rank_paths_by_fewest_transfers(paths)
         paths = [path for path, transfers in ranked]
-    print(f"Found {len(paths)}. Sorted by SORT_TYPE_PLACEHOLDER")
 
-    #TODO: Use sort_choice to sort the found list of possible paths to take
-    # from point A to point B
+    print(f"Found {len(paths)}. Sorted by {sort_labels[sort_choice]}")
 
     path_summaries = []
 
