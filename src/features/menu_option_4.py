@@ -164,6 +164,12 @@ def get_shortest_paths(start, end, limit=3):
     Returns up to three paths arranged from shortest to longest.
     distance."""
 
+    if not isinstance(start, str) or not isinstance(end, str):
+        return []
+
+    if not isinstance(limit, int) or limit <= 0:
+        return []
+
 # Get all available stop names.
     available_stops = stop_names()
 
