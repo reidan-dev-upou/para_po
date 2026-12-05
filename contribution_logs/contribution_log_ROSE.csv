@@ -8,6 +8,8 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-20,Mary Rose Ramos,0.5,Revised and organized the Shortest Distance algorithm documentation,none yet,none
 2026-11-27,Mary Rose Ramos,4.0,Created shortest_distance function,get_shortest_paths,none
 2026-12-02,Mary Rose Ramos,0.3,Drafted cheapest_fare pseudocode,none yet,none
+2026-12-05,Mary Rose Ramos,0.5,Created cheapest_fare function,get_cheapest_fare,none
+2026-12-05,Mary Rose Ramos,4.0,Added TC13-TC22 tests for shortest_distance and cheapest_fare ,get_cheapest_fare_paths and get_shortest_paths,none
 
 
 

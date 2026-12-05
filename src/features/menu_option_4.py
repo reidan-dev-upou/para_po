@@ -109,29 +109,52 @@ def rank_paths_by_fewest_transfers(valid_paths):
 # Author: Mary Rose P Ramos
 # Menu Option 4: Cheapest Fare Feature 
 
-def get_cheapest_fare_paths(start, end, passenger_type, limit=3):
-    """Find the three available jeepney routes with the lowest estimated fares."""
+def get_cheapest_fare_paths(path_results, limit=3):
+    """Find the three available jeepney routes with the lowest total fares."""
 
-    # Get the available jeepney stops.
-    available_stops = stop_names()
-
-    valid_start = None
-    valid_end = None
-
-    # Check whether the entered stops are valid.
-    for stop in available_stops:
-
-        if stop.lower() ==start.strip().lower():
-            valid_start = stop
-
-        if stop.lower() ==end.strip().lower():
-            valid_end = stop
-
-    # Stop if either stop is not found.
-    if valid_start is None or valid_end is None:
+    if not isinstance(limit, int) or limit <= 0:
         return []
 
+    if not path_results:
+        return []
 
+    valid_results = []
+
+    # Keep results that contain a numeric fare.
+    for path_details in path_results:
+        if isinstance(path_details, dict):
+            if "fare" in path_details:
+                if isinstance(path_details["fare"], (int, float)):
+                    valid_results.append(path_details)
+
+    if len(valid_results) == 0:
+        return []
+    
+    # Arrange paths from lowest fare to highest fare.
+    for i in range(len(valid_results)):
+        for j in range(0, len(valid_results) - i - 1):
+
+            first_fare = valid_results[j]["fare"]
+            second_fare = valid_results[j + 1]["fare"]
+
+            if first_fare > second_fare:
+                temporary = valid_results[j]
+                valid_results[j] = valid_results[j + 1]
+                valid_results[j + 1] = temporary
+
+    # Select only the top three cheapest paths.
+    cheapest_paths = []
+    count = 0
+
+    for path_details in valid_results:
+        if count < limit:
+            cheapest_paths.append(path_details)
+            count = count + 1
+
+    return cheapest_paths
+
+                   
+         
 # Author: Mary Rose P Ramos
 # Menu Option 4: Shortest Distance Feature 
 
