@@ -9,3 +9,6 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-26,Karol Anne Panaligan,0.40,Integrated Popular Destinations with Menu 4 and tested different scenarios,get_most_searched_destinations; show_menu_4,issues with terminal output during testing
 2026-11-27,Karol Anne Panaligan,0.20,Updated Popular Destinations docstring and return values and completed 5 automated tests,get_most_searched_destinations,none
 2026-11-27,Karol Anne Panaligan,2.50,Added and tested 5 automated test cases for Popular Destinations,get_most_searched_destinations,test failures due to CSV data differences and syntax errors
+2026-12-04,Karol Anne Panaligan,0.15,Manually tested both my functions in v3.0 and it ran successfully,save_trip_history;get_most_searched_destinations,none
+2026-12-04,Karol Anne Panaligan,0.05,Updated doccstring for Popular Destinations function,get_most_searched_destinations,none
+2026-12-04,Karol Anne Panaligan,2.00,Fixed 3 save trip history tests,add_trip_history,outdated test parameters
