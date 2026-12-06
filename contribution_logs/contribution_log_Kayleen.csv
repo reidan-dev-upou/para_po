@@ -10,4 +10,5 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-11-28,Kayleen Rosette Lagunday,0.25,updated get_group_seed() function,none yet,none
 2026-11-30,Kayleen Rosette Lagunday,0.25,added authors to search_recursively() and find_all_paths(),none yet,none
 2026-11-30,Kayleen Rosette Lagunday,0.5,added and run test in test_menu_option_1 for get_group_seed() and get_group_settings(),none yet,none
-2026-12-06,Kayleen Rosette Lagunday,0.5,run test for src/lib/io/members.py,none yet,none
+2026-12-06,Kayleen Rosette Lagunday,0.5,added and run test for src/lib/io/members.py,none yet,none
+2026-12-06,Kayleen Rosette Lagunday,0.5,moved tests from test_menu_option_1 for get_group_seed() and get_group_settings() to src/lib/setup.py,none yet,none
