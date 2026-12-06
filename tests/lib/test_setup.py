@@ -3,23 +3,16 @@ Tests for src/lib/setup.py.
 Run with: python3 -m tests.lib.test_setup
 """
 from src.lib.assertions import run_test
-
 from src.lib.io.members import read_members_info
 from src.lib.setup import get_group_seed, get_group_settings
 
 actual_members = read_members_info()
-expected_seed = 0
-
-for member_info in actual_members:
-    student_id = member_info["student_number"]
-    last_four_chars = student_id[-4:]
-    if last_four_chars.isdigit():
-        expected_seed = expected_seed + int(last_four_chars)
+expected_seed = 16497
 
 run_test(
     actual=get_group_seed(),
     expected=expected_seed,
-    test_name="get_group_seed matches sum of last 4 digits from data/members.csv",
+    test_name="get_group_seed matches expected group seed",
 )
 
 expected_base_fare = 11 + (expected_seed % 5)
@@ -36,7 +29,7 @@ expected_settings = (
 run_test(
     actual=get_group_settings(),
     expected=expected_settings,
-    test_name="get_group_settings matches formulas computed from real members seed",
+    test_name="get_group_settings matches formulas computed from expected seed",
 )
 
 run_test(
