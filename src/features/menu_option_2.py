@@ -4,6 +4,7 @@ Menu option 2: view all stops.
 
 from src.lib.io.stops import read_stops
 
+# Author: Andrian Mondares
 def get_stop_names(stop_rows):
     """Turn the rows of stops.csv into a clean, sorted list of stop names.
     stop_rows: list of dictionaries from read_stops().
@@ -18,6 +19,7 @@ def get_stop_names(stop_rows):
         names.append(name)
     return sorted(names, key=str.casefold)
 
+# Author: Andrian Mondares
 def show_menu_2():
     """Print every stop as a numbered list, A to Z.
     Takes no parameters and returns nothing.
