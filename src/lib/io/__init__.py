@@ -13,7 +13,7 @@ def read_menu_input():
     while True:
         # If input is invalid a.) not within 1-5, and b.) is not a digit
         # The program will ask again until input is valid.
-        if input_choice.isdigit():
+        if input_choice.isdecimal():
             if 1 <= int(input_choice) <= 5:
                 break
             print("Invalid input. Try again!\n")

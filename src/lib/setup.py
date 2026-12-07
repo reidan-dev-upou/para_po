@@ -31,7 +31,7 @@ def get_group_seed():
 
         #TODO: Add validation here just in case the last for digits aren't numbers.
         #Example: 2026-311AB. This will raise an error.
-        if not last_4_digits.isdigit():
+        if not last_4_digits.isdecimal():
             print("Error: It is not a valid number.")
 
         else:

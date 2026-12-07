@@ -201,7 +201,7 @@ def find_route(origin, destination, passenger_type, sort_choice):
         choice = input(f"Save which path to your trip history? (1-{len(path_summaries)}, or 0 to skip): ")
         if choice == "0":
             break
-        if choice.isdigit() and 1 <= int(choice) <= len(path_summaries):
+        if choice.isdecimal() and 1 <= int(choice) <= len(path_summaries):
             chosen = path_summaries[int(choice) - 1]
             add_trip_history(origin, destination, chosen["path"], chosen["fare"])
             print("Trip saved to data/trip_history.csv.")

@@ -59,3 +59,4 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-12-05,Reiniel Dan Pablo,0.6,Hand traced search_recursively against the real routes.csv graph,search_recursively,"Routes through Cubao took 100+ calls each, too big to read; redone on a small test graph"
 2026-12-05,Reiniel Dan Pablo,0.5,"Built a small test graph (test_routes.csv/test_stops.csv, points A-M) with 7 hand-traced search_recursively cases",search_recursively,none
 2026-12-05,Reiniel Dan Pablo,0.4,"Captured v04 run screenshots (cheapest fare sort, shortest distance sort, admin mode special-character validation) into deliverables/v04/screenshots",none,none
+2026-12-07,Reiniel Dan Pablo,0.3,Switched isdigit() to isdecimal() in input validation to reject superscript digits,"read_menu_input, find_route, get_group_seed",none
