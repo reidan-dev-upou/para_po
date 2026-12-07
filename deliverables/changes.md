@@ -1,3 +1,28 @@
+# Changes (v03 → v04)
+
+## `src/features/menu_option_1.py`
+- `get_path_fare()`, `get_path_distance()` (new): total fare/distance for a whole path, used as sort keys
+- `find_route()`: sort choices `[1]` cheapest fare and `[2]` shortest distance now really sort the found paths, instead of printing `SORT_TYPE_PLACEHOLDER`; `[3]` fewest transfers still uses `rank_paths_by_fewest_transfers()`
+
+## `src/features/menu_option_3.py` (admin mode)
+- `add_a_stop()`: blocks special characters (`! @ # $ % ^ & * < > + = |`) in a new stop name
+- `add_a_segment()`, `remove_a_stop()`, `remove_a_segment()`: numeric prompts switched from `isdigit()` to `isdecimal()` so a superscript-style digit no longer crashes the prompt
+
+## `src/features/menu_option_4.py`
+- `get_cheapest_fare_paths()` (new, Rose): validates the origin/destination stops for a cheapest-fare lookup; not finished or wired into a menu yet
+
+## Tests
+- `tests/features/test_menu_option_4.py`: added coverage for `rank_paths_by_fewest_transfers()` (transfer tie-breaking, empty input, 3-result cap)
+- `tests/lib/io/test_trip_history.py`: updated for `add_trip_history()` no longer taking a `date` parameter
+
+## `deliverables/algorithms/`
+- `menu_option_1/recursive_hand_trace.md` (new): 7-case hand trace of `search_recursively` on a small test graph (`menu_option_1/test_data/`), built after the real `routes.csv` graph proved too big to trace by hand
+- `menu_option_3/admin_mode_pseudocode.txt`: updated for the special-character check in `add_a_stop`
+- `menu_option_4/cheapest_fare.md` (new): pseudocode for the in-progress cheapest-fare feature
+
+## `deliverables/v04/screenshots/` (new)
+- Main menu, menu option 1 sorted by cheapest fare and by shortest distance, menu option 3's special-character validation, exit
+
 # Changes (v02 → v03)
 
 ## `src/features/menu_option_1.py`

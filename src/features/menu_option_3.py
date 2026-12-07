@@ -111,7 +111,7 @@ def add_a_stop():
     
     csv_stops = read_stops()
     csv_routes = read_routes()
-    
+    blocked_characters = ['!', '@', '#', '$', '%', '^', '&', '*', '<', '>', '+', '=', '|']
 
     while True:
         print("Enter 0 to exit")
@@ -120,10 +120,14 @@ def add_a_stop():
             return 
          
         duplicate_checker = False
-        
         for stop in csv_stops:
             if stop["stop_name"].lower() == new_stop:
                 duplicate_checker = True
+
+        special_character = False
+        for letter in new_stop:
+            if letter in blocked_characters:
+                special_character = True
 
         if duplicate_checker == True:
             print("")
@@ -132,6 +136,10 @@ def add_a_stop():
         elif new_stop == "":
             print("")
             print("Stop names must contain letters and/or numbers. Please try again or enter 0 to exit")
+            print("")
+        elif special_character == True:
+            print("")
+            print(f"{new_stop.title()} has special characters that are not allowed. Please enter another name or enter 0 to exit.")
             print("")
         else:
             break
@@ -160,7 +168,7 @@ def add_a_stop():
         connection_choice = input(f"Where does {new_stop} connect? Enter a number from the list or enter 0 to exit: ").strip()
         if connection_choice == "0":
             return
-        if not connection_choice.isdigit():
+        if not connection_choice.isdecimal():
             print("")
             print(f"Invalid choice. Enter a number from 1 to {len(chosen_route)} or enter 0 to exit")
             print("")
@@ -256,7 +264,7 @@ def add_a_segment():
         print("")
         if stop_1 == "0":
             return
-        if not stop_1.isdigit():
+        if not stop_1.isdecimal():
             print("")
             print(f"Invalid choice. Enter a number from 1 to {len(chosen_route)} or enter 0 to exit")
             print("")
@@ -280,7 +288,7 @@ def add_a_segment():
         stop_2 = input("Choose stop B (enter a number): ").strip()
         if stop_2 == "0":
             return
-        if not stop_2.isdigit():
+        if not stop_2.isdecimal():
             print("")
             print(f"Invalid choice. Enter a number from 1 to {len(chosen_route)} or enter 0 to exit")
             print("")
@@ -391,7 +399,7 @@ def remove_a_stop():
         delete_choice = input("Which stop would you like to remove?: ").strip()
         if delete_choice == "0":
             return
-        if not delete_choice.isdigit():
+        if not delete_choice.isdecimal():
             print("")
             print(f"Invalid choice. Enter a number from 1 to {len(chosen_route)} or enter 0 to exit")
             print("")
@@ -499,7 +507,7 @@ def remove_a_segment():
         print("")
         if stop_1 == "0":
             return
-        if not stop_1.isdigit():
+        if not stop_1.isdecimal():
             print("")
             print(f"Invalid choice. Enter a number from 1 to {len(chosen_route)} or enter 0 to exit")
             print("")
@@ -528,7 +536,7 @@ def remove_a_segment():
         stop_2 = input("Choose stop B (enter a number): ").strip()
         if stop_2 == "0":
             return
-        if not stop_2.isdigit():
+        if not stop_2.isdecimal():
             print("")
             print(f"Invalid choice. Enter a number from 1 to {len(chosen_route)} or enter 0 to exit")
             print("")
