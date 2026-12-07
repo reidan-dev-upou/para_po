@@ -28,7 +28,7 @@ MENU_SETUP_HEADER = f"""
      Discount ........ DISCOUNT_PERCENTAGE% for students, senior citizens, and PWDs 
 ============================================================== 
 Loading data/stops.csv ...... DATA_STOPS stops loaded. 
-Loading data/routes.csv ..... DATA_ROUTES routes, 17 segments loaded.
+Loading data/routes.csv ..... DATA_ROUTES routes, DATA_SEGMENTS segments loaded.
 """
 
 MENU_OPTIONS = f"""

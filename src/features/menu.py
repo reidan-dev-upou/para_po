@@ -7,7 +7,7 @@ from src.lib.setup import get_group_seed, get_group_settings
 from src.lib.constants import GROUP_NAME, MENU_SETUP_HEADER, MENU_OPTIONS
 from src.lib.io import read_menu_input
 from src.lib.io.members import read_members_info
-from src.lib.io.routes import read_routes
+from src.lib.io.routes import read_route_groups, read_routes
 from src.lib.io.stops import read_stops
 from src.features.menu_option_1 import show_menu_1
 from src.features.menu_option_2 import show_menu_2
@@ -33,8 +33,10 @@ def update_setup_header():
         "EXTRA_FARE": fare_per_extra_km,
         "DISCOUNT_PERCENTAGE": discount_rate,
         "DATA_STOPS": len(read_stops()),
-        "DATA_ROUTES": len(read_routes()),
+        "DATA_ROUTES": len(read_route_groups()),
+        "DATA_SEGMENTS": len(read_routes()), 
     }
+
 
     for placeholder, actual_value in setup_header_dict.items():
         # replace() returns a new string, it doesn't change setup_header in place

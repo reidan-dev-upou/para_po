@@ -6,6 +6,24 @@ from src.lib.constants import DATA_DIR
 from src.lib.io import read_csv, overwrite_csv, append_csv
 
 # Author: Reiniel Dan Pablo
+def read_route_groups():
+    """
+    Reading only the route groups from read_routes()
+    """
+
+    route_groups = []
+    for route in read_routes():
+        route_name = route.get("route_name")
+        if not route_name:
+            continue
+
+        if route_name in route_groups:
+            continue
+
+        route_groups.append(route_name)
+    return route_groups
+
+# Author: Reiniel Dan Pablo
 def read_routes():
     """
     Read data/routes.csv
