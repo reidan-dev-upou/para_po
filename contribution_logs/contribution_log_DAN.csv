@@ -62,3 +62,4 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-12-07,Reiniel Dan Pablo,0.3,Switched isdigit() to isdecimal() in input validation to reject superscript digits,"read_menu_input, find_route, get_group_seed",none
 2026-12-08,Reiniel Dan Pablo,0.4,Added a required-data-files check at startup that prints which file is missing and stops instead of running on empty data,main,"read_csv already returned an empty list for a missing file, letting the program continue silently with broken data instead of failing loudly"
 2026-12-08,Reiniel Dan Pablo,0.5,Added read_route_groups and split the setup header's route count into DATA_ROUTES (unique routes) and DATA_SEGMENTS (all segments),"read_route_groups, update_setup_header",none
+2026-12-10,Reiniel Dan Pablo,0.1,Trimmed the merge-credit wording from v02-v04 entries in version_log.txt so each line just describes what changed,none,none
