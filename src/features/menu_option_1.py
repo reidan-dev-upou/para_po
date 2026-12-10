@@ -210,6 +210,7 @@ def find_route(origin, destination, passenger_type, sort_choice):
             break
         print(f"Invalid choice. Enter a number from 1 to {len(path_summaries)}, or 0 to skip.")
 
+# Author: Reiniel Dan Pablo
 def show_menu_1():
     print("--- FIND A ROUTE ---")
 
