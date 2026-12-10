@@ -26,6 +26,7 @@ def validate_input_stop(label):
             print("Press [0] to return to MAIN MENU.\n")
     return stop
 
+# Author: Reiniel Dan Pablo, Kayleen Rosette Lagunday
 def get_fare_breakdown(distance, passenger_type):
     """Work out a ride's fare, and the "how the fare was computed" lines for it.
 
@@ -57,10 +58,12 @@ def get_fare_breakdown(distance, passenger_type):
 
     return fare, lines
 
+# Author: Reiniel Dan Pablo, Kayleen Rosette Lagunday
 def get_total_fare(distance, passenger_type):
     fare, _ = get_fare_breakdown(distance, passenger_type)
     return fare
 
+# Author: Reiniel Dan Pablo, Kayleen Rosette Lagunday
 def get_path_fare(path, passenger_type):
     """Total fare for a path, summed per ride (consecutive hops on the same route)."""
     total = 0
@@ -77,13 +80,12 @@ def get_path_fare(path, passenger_type):
         total += get_total_fare(ride_distance, passenger_type)
     return total
 
+# Author: Reiniel Dan Pablo
 def get_path_distance(path):
     total = 0
     for from_stop, to_stop, distance_km, route_name in path:
         total += distance_km
     return total
-
-
 
 # Author: Reiniel Dan Pablo
 def get_search_inputs():
