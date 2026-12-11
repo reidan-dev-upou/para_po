@@ -6,7 +6,7 @@ Menu option 1: find a route.
 
 import math
 
-from src.lib.setup import get_group_settings
+from src.lib.setup import get_group_seed, get_group_settings
 from src.lib.utils import find_all_paths, stop_names
 from src.lib.io.trip_history import add_trip_history
 from src.features.menu_option_4 import rank_paths_by_fewest_transfers
@@ -35,8 +35,9 @@ def get_fare_breakdown(distance, passenger_type):
 
     Returns (fare, lines).
     """
-    base_fare, base_distance, fare_per_extra_km, discount_rate = get_group_settings()
-
+    seed = get_group_seed()
+    base_fare, base_distance, fare_per_extra_km, discount_rate = get_group_settings(seed)
+    
     if distance <= base_distance:
         extra_km = 0
         subtotal = base_fare
