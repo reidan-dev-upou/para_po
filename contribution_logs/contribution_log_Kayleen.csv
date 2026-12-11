@@ -15,3 +15,4 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-12-09,Kayleen Rosette Lagunday,1.0,added and tun tests for get_fare_breakdown, get_total_fare, and get_path_fare,get_total_fare and get_path_fare,none 
 2026-12-09,Kayleen Rosette Lagunday,0.25,added parameter,get_group_settings,none
 2026-12-09,Kayleen Rosette Lagunday,0.50,updated test in test_setup.py,none yet,none
+2026-12-11,Kayleen Rosette Lagunday,0.50,updated a function,update_setup_header,none
