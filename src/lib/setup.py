@@ -6,12 +6,10 @@ the main menu starts.
 from src.lib.io.members import read_members_info
 
 # Author: Kayleen Rosette Lagunday
-def get_group_settings():
+def get_group_settings(seed):
     """
-    Calculate and return base_fare, base_distance, fare_per_extra_km, discount_rate using the group seed.
+    Calculate and return base_fare, base_distance, fare_per_extra_km, discount_rate using the given seed.
     """
-    seed = get_group_seed()
-
     base_fare = 11 + (seed % 5)
     base_distance = 3 + (seed % 3)
     fare_per_extra_km = 1.50 + (seed % 4) * 0.25

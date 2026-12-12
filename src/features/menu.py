@@ -23,7 +23,8 @@ def update_setup_header():
     """
     setup_header = MENU_SETUP_HEADER
     members_info = [info["member_name"] for info in read_members_info()]
-    base_fare, base_distance, fare_per_extra_km, discount_rate = get_group_settings()
+    group_seed = get_group_seed()
+    base_fare, base_distance, fare_per_extra_km, discount_rate = get_group_settings(group_seed)
 
     setup_header_dict = {
         "GROUP_NAME": GROUP_NAME,

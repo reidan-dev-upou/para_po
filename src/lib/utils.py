@@ -73,8 +73,7 @@ def check_travel_cache(start, end):
         paths.append(hops)
     return paths
 
-# Author: Reiniel Dan Pablo
-# Author: Karol Anne Panaligan and Kayleen Rosette Lagunday
+# Author: Reiniel Dan Pablo, Karol Anne Panaligan, Kayleen Rosette Lagunday 
 def search_recursively(graph, start, end, visited=None):
     """Find every way to get from start to end without passing the same stop twice.
 
@@ -99,8 +98,7 @@ def search_recursively(graph, start, end, visited=None):
             paths.append([(start, neighbor, distance_km, route_name)] + sub_path)
     return paths
 
-# Author: Reiniel Dan Pablo
-# Author: Karol Anne Panaligan and Kayleen Rosette Lagunday
+# Author: Reiniel Dan Pablo, Karol Anne Panaligan, Kayleen Rosette Lagunday 
 def find_all_paths(start, end):
     """Find every way to get from start to end, reusing a cached trip if there is one.
 

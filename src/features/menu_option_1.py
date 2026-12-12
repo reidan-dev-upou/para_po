@@ -6,7 +6,7 @@ Menu option 1: find a route.
 
 import math
 
-from src.lib.setup import get_group_settings
+from src.lib.setup import get_group_seed, get_group_settings
 from src.lib.utils import find_all_paths, stop_names
 from src.lib.io.trip_history import add_trip_history
 from src.features.menu_option_4 import rank_paths_by_fewest_transfers
@@ -26,6 +26,7 @@ def validate_input_stop(label):
             print("Press [0] to return to MAIN MENU.\n")
     return stop
 
+# Author: Reiniel Dan Pablo, Kayleen Rosette Lagunday
 def get_fare_breakdown(distance, passenger_type):
     """Work out a ride's fare, and the "how the fare was computed" lines for it.
 
@@ -34,8 +35,9 @@ def get_fare_breakdown(distance, passenger_type):
 
     Returns (fare, lines).
     """
-    base_fare, base_distance, fare_per_extra_km, discount_rate = get_group_settings()
-
+    seed = get_group_seed()
+    base_fare, base_distance, fare_per_extra_km, discount_rate = get_group_settings(seed)
+    
     if distance <= base_distance:
         extra_km = 0
         subtotal = base_fare
@@ -57,10 +59,12 @@ def get_fare_breakdown(distance, passenger_type):
 
     return fare, lines
 
+# Author: Reiniel Dan Pablo, Kayleen Rosette Lagunday
 def get_total_fare(distance, passenger_type):
     fare, _ = get_fare_breakdown(distance, passenger_type)
     return fare
 
+# Author: Reiniel Dan Pablo, Kayleen Rosette Lagunday
 def get_path_fare(path, passenger_type):
     """Total fare for a path, summed per ride (consecutive hops on the same route)."""
     total = 0
@@ -77,13 +81,12 @@ def get_path_fare(path, passenger_type):
         total += get_total_fare(ride_distance, passenger_type)
     return total
 
+# Author: Reiniel Dan Pablo
 def get_path_distance(path):
     total = 0
     for from_stop, to_stop, distance_km, route_name in path:
         total += distance_km
     return total
-
-
 
 # Author: Reiniel Dan Pablo
 def get_search_inputs():
@@ -208,6 +211,7 @@ def find_route(origin, destination, passenger_type, sort_choice):
             break
         print(f"Invalid choice. Enter a number from 1 to {len(path_summaries)}, or 0 to skip.")
 
+# Author: Reiniel Dan Pablo
 def show_menu_1():
     print("--- FIND A ROUTE ---")
 

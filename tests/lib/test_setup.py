@@ -27,13 +27,19 @@ expected_settings = (
 )
 
 run_test(
-    actual=get_group_settings(),
+    actual=get_group_settings(expected_seed),
     expected=expected_settings,
     test_name="get_group_settings matches formulas computed from expected seed",
 )
 
 run_test(
-    actual=len(actual_members) > 0,
+    actual=len(actual_members) == 8,
     expected=True,
-    test_name="data/members.csv contains at least one team member record",
+    test_name="data/members.csv contains eight member records",
+)
+
+run_test(
+    actual=get_group_settings(expected_seed),
+    expected=(13.00, 3, 1.75, 15),
+    test_name="get_group_settings returns 13.00, 3, 1.75, and 15 for expected seed",
 )
