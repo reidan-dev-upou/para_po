@@ -63,3 +63,11 @@ date,member_name,hours,what_i_did,functions_touched,problems_met
 2026-12-08,Reiniel Dan Pablo,0.4,Added a required-data-files check at startup that prints which file is missing and stops instead of running on empty data,main,"read_csv already returned an empty list for a missing file, letting the program continue silently with broken data instead of failing loudly"
 2026-12-08,Reiniel Dan Pablo,0.5,Added read_route_groups and split the setup header's route count into DATA_ROUTES (unique routes) and DATA_SEGMENTS (all segments),"read_route_groups, update_setup_header",none
 2026-12-10,Reiniel Dan Pablo,0.1,Trimmed the merge-credit wording from v02-v04 entries in version_log.txt so each line just describes what changed,none,none
+2026-12-12,Reiniel Dan Pablo,0.1,"Merged dev_JP, dev_KAROL, dev_LOUIS, and dev_kayleen into main for v05",none,none
+2026-12-12,Reiniel Dan Pablo,0.3,Made get_group_settings take the group seed as a parameter instead of calling get_group_seed() itself,"get_group_settings, update_setup_header",none
+2026-12-12,Reiniel Dan Pablo,0.4,Finished get_cheapest_fare_paths as a sort over already-computed path fares and added type validation to get_shortest_paths,"get_cheapest_fare_paths, get_shortest_paths",none
+2026-12-12,Reiniel Dan Pablo,0.2,Fixed add_a_stop and add_a_segment to save the floated distance instead of the raw input string,"add_a_stop, add_a_segment","distance was saved as the raw input string, so later numeric comparisons on it would have failed"
+2026-12-12,Reiniel Dan Pablo,0.1,Added .gitignore entry for .DS_Store,none,none
+2026-12-12,Reiniel Dan Pablo,0.1,Tagged and pushed commit as v05,none,none
+2026-12-12,Reiniel Dan Pablo,0.5,"Captured v05 run screenshots (main menu, find-a-route, admin mode add-a-segment with the floated-distance fix, exit) into deliverables/v05/screenshots",none,none
+2026-12-12,Reiniel Dan Pablo,0.6,"Put together deliverables/final (program copy, version log, GitHub commit history, zipped version tags, sample outputs) for submission",none,none
