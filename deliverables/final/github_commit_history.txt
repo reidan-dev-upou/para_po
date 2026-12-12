@@ -1,0 +1,244 @@
+PARA PO! Jeepney Route Finder - GitHub commit history
+Repository: https://github.com/reidan-dev-upou/para_po
+Exported: 2026-12-12
+
+This file stands in for the versions/ folder (see version_log.txt for the
+version-by-version summary). Every tagged version below is a real commit in
+this repository's history, retrievable with: git checkout <tag>
+
+=== Version tags ===
+bc17b8f859bbd3dbd4168d8e6aa0dc5eea9d0661 | v00 | 2026-11-08 | Dan Pablo | Update contribution log entries
+c1a15b5e24dc34096631146cb0157d1cace919de | v01 | 2026-11-14 | Dan Pablo | Tag v01: working menu to option dispatch framework
+2915cc771786dc7cfdbe64feebd6b69833bbea95 | v02 | 2026-11-21 | Dan Pablo | Add v02 entry to version log
+7de4fa2b65bb9f688341ebfb3bbe755c5ad012e1 | v03 | 2026-12-02 | Dan Pablo | Add v03 entry to version log
+1255ed1ad3b28d07d27c4caac290f0bdf0f33b78 | v04 | 2026-12-05 | Dan Pablo | Add v04 entry to changes.md and version_log.txt
+3a0bb6209458984a1c2d264a90d3ccb5dd675f49 | v05 | 2026-12-12 | Dan Pablo | Add v05 entry to version_log.txt and changes.md
+
+=== Full commit history (main branch) ===
+2026-12-12  3a0bb62  Dan Pablo  Add v05 entry to version_log.txt and changes.md
+2026-12-12  05edebf  Dan Pablo  Merge remote-tracking branch 'origin/dev_kayleen'
+2026-12-12  8cb70ce  Dan Pablo  Merge remote-tracking branch 'origin/dev_LOUIS'
+2026-12-12  844512b  Dan Pablo  Merge remote-tracking branch 'origin/dev_KAROL'
+2026-12-12  a3a4f65  Dan Pablo  Merge remote-tracking branch 'origin/dev_JP'
+2026-12-11  6ebc9ad  kl-up  Update get_fare_breakdown to use group_seed and modify contribution log
+2026-12-11  7f4532d  kl-up  Update update_setup_header function to include group_seed parameter for get_group_settings
+2026-12-11  014de72  Karol Anne Panaligan  Updated contribution log
+2026-12-11  2911076  Louis  Log admin mode testing and correct test-writing hours
+2026-12-10  2219bc2  kl-up  Add author attribution for show_menu_1 function
+2026-12-10  0a9d487  kl-up  Refactor contribution log entries for clarity and consistency
+2026-12-10  ce1250f  kl-up  Update .gitignore and contribution log; add new PowerPoint test cases for recursion
+2026-12-10  5d1d9c3  Dan Pablo  Fix missing glyph in build_route_graph slide deck (unsupported ↔ character)
+2026-12-10  a16d160  Dan Pablo  Trim merge-credit wording from version_log entries, ignore .DS_Store
+2026-12-10  ce964c1  Dan Pablo  Add recursion guide slide decks
+2026-12-10  f056da5  kl-up  Refactor author annotations in menu_option_1 and utils to consolidate authorship
+2026-12-09  32e2220  Jose Paolo  save floated_distance instead of new_distance in add_a_stop and add_a_segment
+2026-12-10  1060bd1  kl-up  Update contribution log and enhance tests for get_group_settings with expected seed parameter
+2026-12-10  02f1829  kl-up  Update contribution log and modify get_group_settings to accept seed parameter
+2026-12-09  39213e4  kl-up  Add tests for fare calculation functions in test_menu_option_1
+2026-12-08  7bdd691  Dan Pablo  Split setup header route count into unique routes and segments
+2026-12-08  f325181  Dan Pablo  Check required data files exist at startup instead of crashing later
+2026-12-07  8b53fda  Dan Pablo  Switch isdigit() to isdecimal() in input validation to reject superscript digits
+2026-12-07  4d3ee6d  Dan Pablo  Merge remote-tracking branch 'origin/dev_mondi'
+2026-12-07  7b4592b  Dan Pablo  Merge remote-tracking branch 'origin/dev_kayleen'
+2026-12-07  3999920  mpramos9-cloud  Merge origin/main into dev_ROSE
+2026-12-07  f8a1122  mondi-upou  Add author lines foor Menu 2
+2026-12-06  0eb3dc4  kl-up  Refactor tests in test_setup.py to use a fixed expected seed and update test descriptions for clarity
+2026-12-06  5a70585  kl-up  Update contribution log and add tests for get_group_seed and get_group_settings functions
+2026-12-06  7f8c8ec  kl-up  Add tests for read_members_info function in test_members.py
+2026-12-05  1255ed1  Dan Pablo  Add v04 entry to changes.md and version_log.txt
+2026-12-05  ba55a0d  Dan Pablo  Add real sort-by for find a route and v04 screenshots
+2026-12-05  a85ddc3  mpramos9-cloud  Update Shortest Distance and contribution log
+2026-12-05  2dc4413  mpramos9-cloud  Update Menu Option 4 tests and contribution log
+2026-12-05  21b1327  Dan Pablo  Merge remote-tracking branch 'origin/dev_ROSE'
+2026-12-05  f64d25e  Dan Pablo  Merge remote-tracking branch 'origin/dev_LOUIS'
+2026-12-05  9c27020  Dan Pablo  Merge remote-tracking branch 'origin/dev_KAROL'
+2026-12-04  ad0a846  Karol Anne Panaligan  Fixed trip history tests and updated docstrings
+2026-12-03  8b4c2bf  Louis  Add tests for rank_paths_by_fewest_transfers
+2026-12-03  9796fc0  mpramos9-cloud  Complete cheapest fare and update contribution log.
+2026-12-02  2241523  Jose Paolo  add 2 Dec contribution log
+2026-12-02  95b8f1a  Jose Paolo  block special characters in add_a_stop stop names
+2026-12-02  1092b15  Jose Paolo  fix superscript crash in admin stop number prompts (isdigit to isdecimal)
+2026-12-02  293f4f6  Dan Pablo  Simplify problems_met note in contribution log
+2026-12-02  13d6d27  Dan Pablo  Add v03 screenshots and update changes.md and contribution log
+2026-12-02  7de4fa2  Dan Pablo  Add v03 entry to version log
+2026-12-01  8f5fba9  Dan Pablo  Merge remote-tracking branch 'origin/dev_kayleen'
+2026-12-01  1f080b9  Dan Pablo  Merge remote-tracking branch 'origin/dev_ROSE'
+2026-12-01  988aed0  Dan Pablo  Merge remote-tracking branch 'origin/dev_LOUIS'
+2026-12-01  2619807  Dan Pablo  Merge remote-tracking branch 'origin/dev_KAROL'
+2026-11-30  1b1e839  Jose Paolo  add 30 Nov testing log
+2026-11-30  1c07188  kl-up  Update contribution log to include test additions for get_group_seed and get_group_settings functions
+2026-11-30  37ff0d1  kl-up  Add tests for get_group_seed and get_group_settings functions in test_menu_option_1.py
+2026-11-30  17802cf  kl-up  Update contribution log and add authors to search_recursively and find_all_paths functions
+2026-11-29  c351699  Jose Paolo  Rename R2 to match its first stop (Quezon Memorial Circle)
+2026-11-29  8dbaa46  Jose Paolo  Update contribution log for 29 Nov
+2026-11-29  4eb65a0  Jose Paolo  Add remove_a_segment
+2026-11-29  6c52fa1  Jose Paolo  Add remove_a_segment pseudocode
+2026-11-29  928196a  Jose Paolo  Add clear_trip_cache, call it after admin changes, update log
+2026-11-29  6be39fc  kfpanaligan  Updated contribution log
+2026-11-28  c1342ce  Louis  Add fewest transfers ranking and wire it into find_route
+2026-11-28  4031eb6  kl-up  Update contribution log to include recent changes in computation of fare and function updates
+2026-11-28  3ebefbc  kl-up  Merge branch 'dev_kayleen' of https://github.com/reidan-dev-upou/para_po into dev_kayleen
+2026-11-28  a4a8d6b  kl-up  Refactor docstrings in get_group_settings and get_group_seed functions for clarity
+2026-11-28  6be3ed4  kl-up  Update contribution log and pseudocode for computation of fare
+2026-11-27  8d2a58f  Karol Anne Fernandez Panaligan  Updated contribution log for Nov 27
+2026-11-27  b1159d6  Karol Anne Fernandez Panaligan  Added automated tests for Popular Destinations
+2026-11-27  eba4324  mpramos9-cloud  Add shortest distance function
+2026-11-27  af8d428  Jose Paolo  Update contribution log for 26 and 27 Nov
+2026-11-27  1ebc6ae  Jose Paolo  Added round to joined distances in remove_a_stop
+2026-11-27  6518195  Jose Paolo  Added remove_a_stop with neighbour joining and end point check
+2026-11-26  6f9e6ed  Louis  Rename segment fields in fewest transfers pseudocode
+2026-11-26  b6f89f8  Jose Paolo  Add boolean return test for admin_mode_password_checker
+2026-11-26  07c9976  Jose Paolo  Add saving to add_a_stop and add_a_segment, add author tags
+2026-11-26  f6dca0a  Karol Anne Panaligan  Updated contribution log for Popular Destinations
+2026-11-26  d94358e  Karol Anne Panaligan  Code integrated with Menu 4
+2026-11-26  e8f6cac  Karol Anne Panaligan  Added Popular Destinations ranking function
+2026-11-25  c479b01  Dan Pablo  Update files
+2026-11-25  d8f40c5  Dan Pablo  Untrack local trip_cache.csv and trip_history.csv
+2026-11-25  b32eaad  Dan Pablo  Add TODO notes to credit remaining authors on shared functions
+2026-11-25  a0e2e93  Dan Pablo  Reset trip_cache.csv and trip_history.csv to just their headers
+2026-11-25  770ac22  Dan Pablo  Add recursive route search, a travel cache, and menu option 1's find-a-route flow
+2026-11-25  0a8ff9d  Dan Pablo  Split io.py into a package, wire up real group settings, add v02 screenshots
+2026-11-24  38bc22d  Dan Pablo  Merge branch 'dev_JP' of https://github.com/reidan-dev-upou/para_po Pulling from dev_JP
+2026-11-24  388e533  Jose Paolo  tested admin_mode_password_checker
+2026-11-24  5c98bbd  mondi-upou  Added pseudocode for menu option 2 Added function to menu_opion_2.py to display the stoop
+2026-11-21  2457d26  Dan Pablo  Fix stray line-number prefix in v02 version log entry
+2026-11-21  2915cc7  Dan Pablo  Add v02 entry to version log
+2026-11-21  dde3980  Dan Pablo  Merge remote-tracking branch 'origin/dev_kayleen'
+2026-11-21  1e8fabb  Dan Pablo  Merge remote-tracking branch 'origin/dev_ROSE'
+2026-11-21  d7a9780  Karol Anne Fernandez Panaligan  Pushing changes to my dev branch
+2026-11-21  f48decb  Karol Anne Fernandez Panaligan  Merge branch 'main' of https://github.com/reidan-dev-upou/para_po into dev_KAROL
+2026-11-21  769c026  kl-up  Update contribution log and enhance setup header with accurate group details
+2026-11-21  b1d41fd  Karol Anne Fernandez Panaligan  Updated contribution log
+2026-11-21  74adf04  kl-up  Add error handling for route calculation in main function
+2026-11-21  e1b87b1  kl-up  Refactor menu_option_1.py to enhance group settings computation and route distance calculation
+2026-11-21  83abc8a  kl-up  Update contribution log by removing outdated entries related to computation of fare
+2026-11-21  bd4d3ea  kl-up  Remove unused import of DATA_DIR in menu_option_1.py
+2026-11-21  4c14b65  kl-up  Refactor computation of fare pseudocode by removing unnecessary steps and clarifying input instructions
+2026-11-21  30e7c95  kl-up  Remove computation of fare script from the algorithms directory
+2026-11-21  428e206  kl-up  Implement member information handling and group settings computation
+2026-11-21  b0cf7ad  Karol Anne Fernandez Panaligan  Added initial Popular Destinations code
+2026-11-21  f352259  Karol Anne Fernandez Panaligan  Added docstring for the Save Trip History function
+2026-11-20  d91f191  mpramos9-cloud  Update Rose contribution log
+2026-11-20  db49af0  mpramos9-cloud  Update shortest distance documentation
+2026-11-20  b89f4ce  Dan Pablo  Add v01 screenshots and update contribution log
+2026-11-20  149d4f7  Dan Pablo  Merge remote-tracking branch 'origin/dev_JP'
+2026-11-20  d6431bc  Dan Pablo  Merge remote-tracking branch 'origin/dev_KAROL'
+2026-11-20  e150e83  Dan Pablo  Merge branch 'dev_ROSE'
+2026-11-20  17d28fd  Dan Pablo  Merge remote-tracking branch 'origin/dev_LOUIS'
+2026-11-20  ebff175  Dan Pablo  Merge remote-tracking branch 'origin/dev_Haze'
+2026-11-20  a882cf5  Jose Paolo  created add_a_segment code unfinished
+2026-11-19  0776a50  Jose Paolo  add_a_segment unfinished code
+2026-11-20  c0d0f14  Dan Pablo  Make run_test handle exceptions and trim long output
+2026-11-19  47254df  Jose Paolo  added contribution log
+2026-11-19  a493afe  Jose Paolo  fixed pseudocode to show nan line,moved route block into its own function and fixed friendly prompts
+2026-11-19  a00b0cf  Jose Paolo  moved the route block into its own function called choose_route
+2026-11-19  f7360cf  Jose Paolo  created add_a_segment pseudocode
+2026-11-20  41e7d67  Louis  Move fewest transfers pseudocode to menu_option_4
+2026-11-19  5b15563  Dan Pablo  Merge branch 'main' of https://github.com/reidan-dev-upou/para_po into dev_ROSE Pulling from remote
+2026-11-19  550c8ab  mpramos9-cloud  Update contribution_log_ROSE.csv
+2026-11-19  b31d984  Karol Anne Panaligan  Updated Popular Destinations pseudocode
+2026-11-19  70265ab  kfpanaligan  Added TODO for merging the code with menu_option_1
+2026-11-19  4b85fca  Karol Anne Panaligan  Merge latest dev_KAROL changes
+2026-11-19  15bab9c  Karol Anne Panaligan  Updated Save Trip History messages
+2026-11-19  4a2e3f7  kfpanaligan  Updated the success and error messages
+2026-11-19  9a58fea  kfpanaligan  Update save_trip_history.md to include validation check
+2026-11-19  2ab6443  Karol Anne Panaligan  Updated contribution log for Save Trip History function
+2026-11-19  bc05a82  Karol Anne Panaligan  Added Save Trip History function
+2026-11-19  de51318  Jose Paolo  updated contribution log
+2026-11-19  decdfc5  Jose Paolo  add_a_stop added save option
+2026-11-19  859a98b  Jose Paolo  update pseudocode
+2026-11-19  3408d91  Jose Paolo  add_a_stop added distance input and check
+2026-11-19  048a031  Jose Paolo  add_a_stop added route connections and cosmetic upgrades
+2026-11-19  ee9c809  Jose Paolo  add_a_stop stop name and route, some cosmetic additions
+2026-11-18  da3ec35  Jose Paolo  added add_a_stop function pseudocode
+2026-11-18  2c817ff  mpramos9-cloud  Create contribution_log_ROSE.csv
+2026-11-18  386c6de  Jose Paolo  added contribution log 18 nov
+2026-11-18  be48059  Jose Paolo  has password check with loop and admin menu placeholders
+2026-11-18  367197c  Jose Paolo  pseudocode for admin mode menu
+2026-11-18  d04b1a9  Haze  Add cheapest fare ranking pseudocode contribution
+2026-11-18  674df4a  Dan Pablo  Merge remote-tracking branch 'origin/dev_kayleen' into dev_DAN
+2026-11-18  eb6e808  Dan Pablo  Fix write_csv dropping data and revert find_all_paths to a stub
+2026-11-18  f6991b3  kl-up  Update contribution log to include recent update for computation_of_fare_pseudocode
+2026-11-18  c07c544  kl-up  Refactor computation of fare pseudocode to initialize group seed from student numbers and encapsulate settings in a function
+2026-11-18  0afef2c  kl-up  Update contribution log to reflect recent update to computation_of_fare_pycode
+2026-11-18  ea5ad40  kl-up  Refactor fare computation to initialize group seed from student numbers and encapsulate settings in a function
+2026-11-17  891568a  Dan Pablo  Add find_all_paths and build_graph for the route-finding requirement
+2026-11-17  059e617  Dan Pablo  Merge remote-tracking branch 'origin/dev_LOUIS'
+2026-11-17  67063f9  Dan Pablo  Harden csv io, add read_routes/stops/members_info, fix main.py import
+2026-11-17  4f5f629  mondi-upou  Editted io.py to add read_csv and write_csv functions.
+2026-11-17  54cadee  mondi-upou  2026-11-17,Andrian Mondares, 1.5, Added csv file routes.csv to data folder, none yet, none 2026-11-17,Andrian Mondares, 1.5, Added csv file stops.csv to data folder, none yet, none 2026-11-17,Andrian Mondares, 0.2, Added def read_csv function, def read_csv, have not yet tested 2026-11-17,Andrian Mondares, 0.8, Added def write_csv function, def write_csv, have not yet tested
+2026-11-14  3fa676d  unknown  Add fewest transfers ranking pseudocode
+2026-11-14  0fa6557  Dan Pablo  Log v01 tag/push and dev branch merges
+2026-11-14  9c539bd  Dan Pablo  Merge branch 'dev_mondi' into main
+2026-11-14  e3582c9  Dan Pablo  Merge branch 'dev_kayleen' into main
+2026-11-14  94dc4af  Dan Pablo  Merge branch 'dev_ROSE' into main
+2026-11-14  51edfe0  Dan Pablo  Merge branch 'dev_KAROL' into main
+2026-11-14  ffb3e76  Dan Pablo  Merge branch 'dev_JP' into main
+2026-11-14  c1a15b5  Dan Pablo  Tag v01: working menu to option dispatch framework
+2026-11-14  63e3929  mpramos9-cloud  Add Shortest Distance algorithm
+2026-11-14  640184a  kl-up  Fix file path in contribution log for computation_of_fare_pycode.py
+2026-11-14  f985594  kl-up  Fix file extension in contribution log for computation_of_fare_pycode
+2026-11-14  8316476  kl-up  Add computation of fare Python code
+2026-11-14  9397f53  kl-up  Fix discount calculation and remove debug print statements in fare computation
+2026-11-14  161e292  kl-up  Refactor fare computation logic in pseudocode and Python code to use dynamic calculations based on seed value
+2026-11-14  4b9535e  kl-up  Add entry for commit and push of computation_of_fare_pycode.md in contribution log
+2026-11-14  e7a0f4c  kl-up  Fix formatting in contribution log and update comment in computation_of_fare_pycode.md
+2026-11-13  e190351  kl-up  Fix entry in contribution log for file creation naming
+2026-11-13  e3e05bb  kl-up  Update contribution log with detailed entries for branch and file creations
+2026-11-13  2a3dee8  kl-up  computation_of_fare
+2026-11-13  027d8b0  kl-up  computation_of_fare_pseudocode
+2026-11-13  f446d92  kl-up  Add entry for branch creation in contribution log
+2026-11-13  0402a9e  kl-up  Add contribution log CSV file for tracking member activities
+2026-11-13  0316f05  kfpanaligan  Updated my contribution log
+2026-11-13  c7a7367  kfpanaligan  Add contribution log for Karol Anne Panaligan
+2026-11-13  08b6f0e  kfpanaligan  Add Popular Searches Pseudocode
+2026-11-13  ecb51b0  kfpanaligan  Add Save Trip History pseudocode
+2026-11-12  2c5a13b  Jose Paolo  Add contribution log entry for admin menu pseudocode
+2026-11-12  65657de  Jose Paolo  Add admin menu function to admin mode pseudocode
+2026-11-11  244d111  Jose Paolo  Add contribution log entry for admin mode pseudocode
+2026-11-11  dea5db1  Jose Paolo  Add admin mode password loop pseudocode
+2026-11-12  cb78c36  Dan Pablo  Add menu pseudocode and log contribution
+2026-11-12  eaef333  Dan Pablo  Document algorithms deliverable folder in README
+2026-11-12  77e50e4  Dan Pablo  Added folders for algorithms deliverables
+2026-11-11  2937336  mondi-upou  2026-11-11,Andrian Mondares, 0.2, Added csv file members.csv to data folder, none yet, none
+2026-11-08  c6badad  Dan Pablo  Update contribution log entries
+2026-11-08  d1f6da2  Dan Pablo  Add run_test import and reformat docstrings in prepared test files
+2026-11-08  1e0dc1c  Dan Pablo  Reformat module docstrings to multi-line style
+2026-11-08  4137e45  Dan Pablo  Update contribution log entries
+2026-11-08  af0d695  Dan Pablo  Add test files and tests section to README
+2026-11-08  fc835f8  Dan Pablo  Add test helper with flexible comparisons
+2026-11-08  39c90af  Dan Pablo  Update README for the flattened menu structure
+2026-11-08  f22e271  Dan Pablo  Flatten user_interface into features
+2026-11-08  43a96cc  Dan Pablo  Update contribution log entries
+2026-11-08  ce5eaa5  Dan Pablo  Simplify main menu call in main.py
+2026-11-08  0184279  Dan Pablo  Wire up main menu loop
+2026-11-08  2ae5bdf  Dan Pablo  Add the five menu option files
+2026-11-08  5a61acb  Dan Pablo  Add setup header fill-in function
+2026-11-08  1588657  Dan Pablo  Add menu input reading function
+2026-11-08  814c2e3  Dan Pablo  Add menu text constants
+2026-11-08  bc17b8f  Dan Pablo  Update contribution log entries
+2026-11-08  4c38c3e  Dan Pablo  Update version log entry
+2026-11-08  9e4c57d  Dan Pablo  Add docstring to features menu file
+2026-11-08  87fff96  Dan Pablo  Wire up main.py entry point
+2026-11-08  825c65e  Dan Pablo  Add menu display functions
+2026-11-08  85dbaa7  Dan Pablo  Add setup functions
+2026-11-08  e9ba20f  Dan Pablo  Add io and utils helper files
+2026-11-08  3d9e1da  Dan Pablo  Add function-writing guide to README
+2026-11-08  959e35a  Dan Pablo  Add gitignore for pycache
+2026-11-08  a776175  Dan Pablo  Add git setup and workflow guide to README
+2026-11-08  844dae2  Dan Pablo  Update contribution log entries
+2026-11-08  531d48e  Dan Pablo  Update version log entry
+2026-11-08  4aa0fb6  Dan Pablo  Add TODO for Documentation Lead in README
+2026-11-08  a04c174  Dan Pablo  Add design document stub
+2026-11-08  0560c64  Dan Pablo  Add developer README
+2026-11-08  8c3a308  Dan Pablo  Move logs and README to deliverables
+2026-11-08  1a29db9  Dan Pablo  Add work in progress note to README
+2026-11-08  a777e78  Dan Pablo  Add Dan's contribution log entries
+2026-11-08  ae53048  Dan Pablo  Add version log base file
+2026-11-08  ec8a464  Dan Pablo  Expand src into features libs and ui
+2026-11-08  88c87b9  Dan Pablo  Add stops and routes csv
+2026-11-08  061df02  Dan Pablo  Continue base project structure
+2026-11-08  ef0ed53  Dan Pablo  Create base project structure
+2026-11-08  c0bdc4d  Dan Pablo  Create contribution logs README
+2026-11-08  4027ee1  reidan-dev-upou  Update README.md
+2026-11-06  8c21752  reidan-dev-upou  Initial commit

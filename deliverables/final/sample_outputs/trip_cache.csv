@@ -1,0 +1,18 @@
+stop_a,stop_b,path_index,hop_index,from_stop,to_stop,distance_km,route_name
+Angeles City,Cubao,0,0,Angeles City,Pandan,1.1,R1 Angeles City - Cubao
+Angeles City,Cubao,0,1,Pandan,Telabastagan,5.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,2,Telabastagan,Sindilan,5.4,R1 Angeles City - Cubao
+Angeles City,Cubao,0,3,Sindilan,San Agustin,4.5,R1 Angeles City - Cubao
+Angeles City,Cubao,0,4,San Agustin,Dolores,2.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,5,Dolores,San Fernando,2.5,R1 Angeles City - Cubao
+Angeles City,Cubao,0,6,San Fernando,San Simon,7.5,R1 Angeles City - Cubao
+Angeles City,Cubao,0,7,San Simon,San Vicente,4.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,8,San Vicente,Calumpit,4.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,9,Calumpit,Malolos,8.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,10,Malolos,Guiguinto,9.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,11,Guiguinto,Balagtas,3.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,12,Balagtas,Bocaue,4.0,R1 Angeles City - Cubao
+Angeles City,Cubao,0,13,Bocaue,Meycauayan,7.3,R1 Angeles City - Cubao
+Angeles City,Cubao,0,14,Meycauayan,Valenzuela,5.9,R1 Angeles City - Cubao
+Angeles City,Cubao,0,15,Valenzuela,Caloocan,4.5,R1 Angeles City - Cubao
+Angeles City,Cubao,0,16,Caloocan,Cubao,10.5,R1 Angeles City - Cubao
