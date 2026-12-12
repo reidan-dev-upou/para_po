@@ -52,6 +52,8 @@ https://youtu.be/-v2skK-R1Ic
 --------------------------------------------------
 Member, AI tool, what was asked, how it helped.
 1. Karol Anne Panaligan, ChatGPT, Asked for explanations of Git commands, Python concepts, error messages and the use of patch(). This helped me understand Git as a first-time user and how to isolate test data from existing CSV files. I also sought guidance on which tool to use to consolidate and edit the demo video. 
-2. Kayleen Rosette Lagunday, Canva & Chatgpt, Canva to edit the video and Chatgpt to explain to me on how to navigate github.
+2. Kayleen Rosette Lagunday, Canva & Gemini, Canva to edit the video and Gemini to explain to me on how to navigate github.
 3. Jose Paolo Aguiluz, Gemini, I used AI to explain to me how to use github(pull, merge, commit, push, grep, restore, log, status)
 4. Mary Rose Ramos, ChatGPT, I used ChatGPT to get beginner-friendly explanations of functions, loops , recursions and other programming concepts used in the project because I found many reference videos and files were often too technical and difficult to follow. I also used it to understand unfamiliar functions in utils.py and why they were needed also in a beginner-programming term. I also used it to explain GitHub.
+5. Andrian Mondares, ChatGPT, I used ChatGPT to get explanations of programming syntax and built-in class modules.
+6. Reiniel Dan Pablo, Claude, Asked for explanations of Python concepts: dict.setdefault(), the difference between isdecimal() and isdigit() for validating numeric input, and asked to make the recursive function flow <ELI5> for the sample guide decks. CLAUDE.
