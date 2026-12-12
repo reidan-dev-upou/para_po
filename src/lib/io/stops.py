@@ -5,7 +5,7 @@ Reading and writing data/stops.csv.
 from src.lib.constants import DATA_DIR
 from src.lib.io import read_csv, overwrite_csv
 
-# Author: Reiniel Dan Pablo
+# Author: 
 def read_stops():
     """
     Read data/stops.csv

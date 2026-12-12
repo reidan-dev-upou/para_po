@@ -50,7 +50,8 @@ https://youtu.be/-v2skK-R1Ic
 
 6. AI USE DECLARATION
 --------------------------------------------------
-#We have to ask our members to update this section
 Member, AI tool, what was asked, how it helped.
-Karol Anne Panaligan, ChatGPT, Asked for explanations of Git commands, Python concepts, error messages and the use of patch(). This helped me understand Git as a first-time user and how to isolate test data from existing CSV files. I also sought guidance on which tool to use to consolidate and edit the demo video. 
-Kayleen Rosette Lagunday, Canva, To edit the part 1 of the video
+1. Karol Anne Panaligan, ChatGPT, Asked for explanations of Git commands, Python concepts, error messages and the use of patch(). This helped me understand Git as a first-time user and how to isolate test data from existing CSV files. I also sought guidance on which tool to use to consolidate and edit the demo video. 
+2. Kayleen Rosette Lagunday, Canva & Chatgpt, Canva to edit the video and Chatgpt to explain to me on how to navigate github.
+3. Jose Paolo Aguiluz, Gemini, I used AI to explain to me how to use github(pull, merge, commit, push, grep, restore, log, status)
+4. Mary Rose Ramos, ChatGPT, I used ChatGPT to get beginner-friendly explanations of functions, loops , recursions and other programming concepts used in the project because I found many reference videos and files were often too technical and difficult to follow. I also used it to understand unfamiliar functions in utils.py and why they were needed also in a beginner-programming term. I also used it to explain GitHub.
