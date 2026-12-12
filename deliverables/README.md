@@ -40,14 +40,29 @@ The fare is computed per ride, with extra kilometers rounded up.
 
 4. REQUIREMENT CHECKLIST
 --------------------------------------------------
-(✓) Sequential statements: A clear start screen that shows the program title, group name, members, and Group Seed settings. Input, then processing, then output for every feature. (✓) Conditionals: Decisions that affect what the program does (game rules, fare rules, priority rules, and so on). Use at least one if / elif / else chain with 3 or more branches.
-(✓) Loops: A main menu loop that repeats until the user chooses Exit. Use both a for loop and a while loop for real work, not only for the menu.
-(✓) Functions: At least 10 functions you wrote yourselves, with parameters and return values. Each function should do one job. Do not repeat the same code; put it in a function (the DRY rule: Don't Repeat Yourself). Each member writes at least one significant function (see Section 7).
-(✓) Recursion: At least one recursive function that solves the option's "recursion focus" (base case and recursive case clearly marked in comments). Using recursion only to repeat the menu does not count.
-(✓) Lists and strings: Store collections of data in lists. Use string methods (for example split, strip, upper/lower, join, slicing) to process text and input.
-(✓) Dictionaries: Use at least two dictionaries for real purposes (for example a lookup table, a record keyed by ID or username, or counting frequencies). A dictionary that is created but never really used does not count.
-(✓) File manipulation: Read data from files when the program starts and save changes so they remain after the program closes. Use at least 3 data files, at least one CSV file (you may use the csv module), and write at least one report or log file.
 
+------------------------------------------------------------------------------------------------------------------------------------
+Topic                   | Status | File Name                       | Function Name
+------------------------|--------|---------------------------------|---------------------------------------------------------------
+Sequential statements   | Met    | src/features/menu.py            | update_setup_header(), show_setup_header()
+Conditionals            | Met    | src/features/menu_option_1.py   | find_route(), get_search_inputs()
+Loops                   | Met    | src/features/menu.py            | show_main_menu()
+                        |        | src/features/menu_option_4.py   | get_most_searched_destinations()
+Functions               | Met    | src/features/, src/lib/         | See Function Ownership Table in design_document.pdf
+Recursion               | Met    | src/lib/utils.py                | search_recursively()
+Lists and strings       | Met    | src/features/menu_option_2.py   | get_stop_names()
+                        |        | src/features/menu_option_3.py   | choose_route()
+Dictionaries            | Met    | src/lib/utils.py                | build_route_graph()
+                        |        | src/features/menu_option_4.py   | get_most_searched_destinations()
+File manipulation       | Met    | src/lib/io/__init__.py          | read_csv(), overwrite_csv(), append_csv()
+                        |        | src/lib/io/trip_history.py      | add_trip_history(), read_trip_history()
+Input validation        | Met    | src/lib/io/__init__.py          | read_menu_input()
+                        |        | src/features/menu_option_1.py   | validate_input_stop(), get_search_inputs()
+Missing or broken files | Met    | src/lib/io/__init__.py          | read_csv()
+                        |        | src/lib/io/trip_history.py      | read_trip_history()
+Standard library only   | Met    | All Python files                | All functions
+Comments and naming     | Met    | All Python files                | All functions with docstrings and author tags
+------------------------------------------------------------------------------------------------------------------------------------
 
 5. DEMO VIDEO
 --------------------------------------------------
@@ -63,3 +78,4 @@ Member, AI tool, what was asked, how it helped.
 4. Mary Rose Ramos, ChatGPT, I used ChatGPT to get beginner-friendly explanations of functions, loops , recursions and other programming concepts used in the project because I found many reference videos and files were often too technical and difficult to follow. I also used it to understand unfamiliar functions in utils.py and why they were needed also in a beginner-programming term. I also used it to explain GitHub.
 5. Andrian Mondares, ChatGPT, I used ChatGPT to get explanations of programming syntax and built-in class modules.
 6. Reiniel Dan Pablo, Claude, Asked for explanations of Python concepts: dict.setdefault(), the difference between isdecimal() and isdigit() for validating numeric input, and asked to make the recursive function flow <ELI5> for the sample guide decks.
+7. Dan Louis Faurillo, ChatGPT, I used ChatGPT for GitHub setup, explaining concepts, and explaining errors.
