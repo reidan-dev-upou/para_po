@@ -148,8 +148,8 @@ WHILE TRUE
       ELSE IF new_distance cannot be converted to a number THEN
            DISPLAY "Invalid distance. Enter a number from 0.1 to {total_distance} km or enter 0 to exit"
       ELSE
-            convert new_distance to float
-            IF new_distance is greater than total_distance or new_distance is less than 0.1 THEN
+            convert new_distance to float and save to variable floated_distance
+            IF floated_distance is greater than total_distance or floated_distance is less than 0.1 THEN
                   DISPLAY "Distance must be between 0.1 and {total_distance} km. Please try again or enter 0 to exit"
             ELSE
                   break
@@ -169,7 +169,7 @@ WHILE TRUE
       END IF
 END WHILE
 TRY
-      SET new_segment to a row with route_name = full_route_name, stop_a = stop number connection_choice in chosen_route, stop_b = new_stop, and distance_km = new_distance
+      SET new_segment to a row with route_name = full_route_name, stop_a = stop number connection_choice in chosen_route, stop_b = new_stop, and distance_km = floated_distance
       CALL add_route with new_segment as its argument
       SAVE new_stop to stops.csv using append_csv
       CALL clear_trip_cache function
@@ -265,8 +265,8 @@ WHILE TRUE
       ELSE IF new_distance cannot be converted to a number THEN
            DISPLAY "Invalid distance. Enter a number from 0.1 to less than {total_distance} km or enter 0 to exit"
       ELSE
-            convert new_distance to float
-            IF new_distance is greater than or equal to total_distance or new_distance is less than 0.1 THEN
+            convert new_distance to float and save to variable floated_distance
+            IF floated_distance is greater than or equal to total_distance or floated_distance is less than 0.1 THEN
                   DISPLAY "Distance must be between 0.1 and less than {total_distance} km. Please try again or enter 0 to exit"
             ELSE
                   break
@@ -290,7 +290,7 @@ TRY
       full_route_name, 
       stop_a = stop number stop_1 of chosen_route, 
       stop_b = stop number stop_2 of chosen_route, and 
-      distance_km = new_distance
+      distance_km = floated_distance
       CALL add_route with new_segment as its argument
       CALL clear_trip_cache function
       DISPLAY "segment successfully added!"

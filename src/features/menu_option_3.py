@@ -220,7 +220,7 @@ def add_a_stop():
             "route_name": full_route_name,
             "stop_a": chosen_route[int(connection_choice) - 1],
             "stop_b": new_stop,
-            "distance_km": new_distance
+            "distance_km": floated_distance
             }
         add_route(new_segment)
         append_csv(DATA_DIR / "stops.csv", {"stop_name": new_stop})
@@ -357,7 +357,7 @@ def add_a_segment():
             "route_name": full_route_name,
             "stop_a": chosen_route[int(stop_1) - 1],
             "stop_b": chosen_route[int(stop_2) - 1],
-            "distance_km": new_distance
+            "distance_km": floated_distance
             }
         add_route(new_segment)
         clear_trip_cache()
