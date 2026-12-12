@@ -1,3 +1,32 @@
+# Changes (v04 → v05)
+
+Merged `dev_JP`, `dev_KAROL`, `dev_LOUIS`, and `dev_kayleen` into `main`.
+
+## `src/lib/setup.py`
+- `get_group_settings()` now takes `seed` as a parameter instead of calling `get_group_seed()` itself; every caller passes its own `get_group_seed()` result
+
+## `src/features/menu.py`
+- `update_setup_header()`: setup header's route count split into `DATA_ROUTES` (unique routes, via new `read_route_groups()`) and `DATA_SEGMENTS` (total segments)
+
+## `src/lib/io/routes.py`
+- `read_route_groups()` (new): unique route names from `read_routes()`
+
+## `src/features/menu_option_4.py`
+- `get_cheapest_fare_paths()`: finished (was a stub in v04); now sorts already-computed path results by fare and returns the top `limit`
+- `get_shortest_paths()`: added type validation on `start`/`end`/`limit`
+
+## `src/features/menu_option_3.py`
+- `add_a_stop()`, `add_a_segment()`: save the parsed `floated_distance` instead of the raw `new_distance` input string
+
+## `main.py`
+- Checks that `data/routes.csv`, `data/members.csv`, and `data/stops.csv` exist at startup and prints a message instead of crashing later if one is missing
+
+## `.gitignore`
+- Ignore `.DS_Store`
+
+## Tests
+- `tests/lib/test_setup.py`, `tests/lib/test_constants.py` (new), `tests/lib/io/test_members.py`, `tests/features/test_menu_option_1.py`, `tests/features/test_menu_option_4.py`: updated/added coverage for the seeded `get_group_settings(seed)` and the finished cheapest-fare sort
+
 # Changes (v03 → v04)
 
 ## `src/features/menu_option_1.py`
