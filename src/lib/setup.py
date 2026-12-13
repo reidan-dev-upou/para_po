@@ -10,7 +10,7 @@ def get_group_settings(seed):
     """
     Calculate and return base_fare, base_distance, fare_per_extra_km, discount_rate using the given seed.
     """
-    base_fare = f"{11 + (seed % 5):.2f}"
+    base_fare = 11 + (seed % 5)
     base_distance = 3 + (seed % 3)
     fare_per_extra_km = 1.50 + (seed % 4) * 0.25
     discount_rate = 15 + (seed % 3) * 5
