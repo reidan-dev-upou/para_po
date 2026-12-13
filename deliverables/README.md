@@ -8,11 +8,30 @@ Team HEX | Group 16 | Option A
 --------------------------------------------------
 Requirements: Python 3 (standard library only).
 
-1. Install Python 3.
-2. Extract the ZIP file.
-3. Open the project folder in your terminal.
-4. Run python main.py (or python3 main.py on Mac).
-5. No additional packages are required.
+Step 1: Install Python 3 if not already installed.
+
+
+Step 2: Download and extract the ZIP file.
+
+
+Step 3: Open the extracted project folder in VS Code.
+
+
+Step 4: Go to Terminal > New Terminal.
+
+
+Step 5: Type the following command and press Enter.
+
+
+        Windows: python main.py
+        macOS:   python3 main.py
+
+
+Step 6: Once the main menu appears, enter your
+        preferred menu option to start using the program.
+
+
+Note: No additional Python packages are required.
 
 
 2. TEAM MEMBERS AND ROLES
@@ -73,7 +92,7 @@ https://youtu.be/-v2skK-R1Ic
 --------------------------------------------------
 Member, AI tool, what was asked, how it helped.
 1. Karol Anne Panaligan, ChatGPT, Asked for explanations of Git commands, Python concepts, error messages and the use of patch(). This helped me understand Git as a first-time user and how to isolate test data from existing CSV files. I also sought guidance on which tool to use to consolidate and edit the demo video. 
-2. Kayleen Rosette Lagunday, Canva & Gemini, Canva to edit the video and Gemini to explain to me on how to navigate github.
+2. Kayleen Rosette Lagunday, Canva & Gemini, Canva to edit the video and Gemini to explain to me how to navigate github.
 3. Jose Paolo Aguiluz, Gemini, I used AI to explain to me how to use github(pull, merge, commit, push, grep, restore, log, status)
 4. Mary Rose Ramos, ChatGPT, I used ChatGPT to get beginner-friendly explanations of functions, loops , recursions and other programming concepts used in the project because I found many reference videos and files were often too technical and difficult to follow. I also used it to understand unfamiliar functions in utils.py and why they were needed also in a beginner-programming term. I also used it to explain GitHub.
 5. Andrian Mondares, ChatGPT, I used ChatGPT to get explanations of programming syntax and built-in class modules.
