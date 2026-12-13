@@ -181,11 +181,11 @@ def find_route(origin, destination, passenger_type, sort_choice):
             full_path_stops.extend(ride["stops"] if not full_path_stops else ride["stops"][1:])
         path_summaries.append({"path": " > ".join(full_path_stops), "fare": total_fare})
 
-        print(f"#{path_index}  Php {total_fare}  |  {total_distance} km  |  {transfer_count} transfer(s)")
+        print(f"#{path_index}  P{total_fare:.2f}  |  {total_distance} km  |  {transfer_count} transfer(s)")
 
         for ride_index, ride in enumerate(rides, start=1):
             ride_fare = get_total_fare(ride["distance"], passenger_type)
-            print(f" Ride {ride_index}: {ride['route_name']}    {ride['distance']} km.    Php {ride_fare}")
+            print(f" Ride {ride_index}: {ride['route_name']}    {ride['distance']} km.    P{ride_fare:.2f}")
             print("\t"," > ".join(ride["stops"]))
             print("")
 

@@ -30,7 +30,7 @@ def update_setup_header():
         "GROUP_NAME": GROUP_NAME,
         "MEMBER_NAMES": ", ".join(sorted(members_info)),
         "GROUP_SEED": get_group_seed(),
-        "BASE_FARE": base_fare,
+        "BASE_FARE": f"{base_fare:.2f}",
         "EXTRA_FARE": fare_per_extra_km,
         "DISCOUNT_PERCENTAGE": discount_rate,
         "DATA_STOPS": len(read_stops()),
